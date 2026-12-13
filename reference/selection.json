@@ -1,0 +1,9 @@
+{
+  "winner": "compact12",
+  "challenger": "compact12",
+  "validation": {
+    "original_B": 59.983814219249105,
+    "LSTM_A": 60.28785068357854,
+    "compact12": 57.53535125946765
+  }
+}
